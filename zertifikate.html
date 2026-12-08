@@ -16,31 +16,159 @@ contact_data: Kontaktdaten
 ---
 
 <div class="flex flex-col w-full h-full pb-8 2xl:pb-12">
-    <h1 class="max-2xl:mt-8 2xl:mt-4 h-12 2xl:h-16 shrink-0">
-        {{page.head_title}}
-    </h1>
-    <div id="certificates" class="flex-1 overflow-y-auto">
-        <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
-            {% for cert in site.certificates reversed %}
-            <div class="flex flex-col gap-y-2">
-            <div class="pt-2 text-sm">
-                {{ cert.name }}
-            </div>
-            <div class="text-xs">
-                {{ cert.institute }}
-            </div>
-                <a href="{{ site.baseurl }}{{ cert.link }}" target="_blank"
-                class="max-2xl:w-[80%] certificate">
-                    <div class="aspect-[2/3] h-fit">
-                        <img
-                            src="{{ site.baseurl }}{{ cert.img }}"
-                            alt="{{ cert.name }}"
-                            class="w-full h-full object-cover object-center border-2 border-cyan-800"
-                            loading="lazy">
+    <h1 class="max-2xl:mt-8 2xl:mt-4 h-12 2xl:h-16 shrink-0">{{ page.head_title }}</h1>
+    <div data-focus="default" class="flex-1 overflow-y-auto">
+        <div id="certificates">
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.certificates reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
                     </div>
-                </a>
+                {% endfor %}
             </div>
-            {% endfor %}
+        </div>
+    </div>
+    <div data-focus="sps" class="flex-1 overflow-y-auto">
+        <div>
+            <h2>Relevant</h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.relevant_certificates.sps reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+            <h2 class="pt-6 2xl:pt-12">
+                Sonstige
+            </h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.additional_certificates.sps reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div data-focus="it" class="flex-1 overflow-y-auto">
+        <div>
+            <h2>Relevant</h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.relevant_certificates.it reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+            <h2 class="pt-6 2xl:pt-12">
+                Sonstige
+            </h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.additional_certificates.it reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div data-focus="data" class="flex-1 overflow-y-auto">
+        <div>
+            <h2>Relevant</h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.relevant_certificates.data reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+            <h2 class="pt-6 2xl:pt-12">
+                Sonstige
+            </h2>
+            <div class="grid grid-cols-1 2xl:grid-cols-3 gap-x-4 2xl:gap-x-12 gap-y-10 pr-2">
+                {% for cert in site.additional_certificates.data reversed %}
+                    <div class="flex flex-col gap-y-2">
+                        <div class="pt-2 text-sm">{{ cert.name }}</div>
+                        <div class="text-xs">{{ cert.institute }}</div>
+                        <a href="{{ site.baseurl }}{{ cert.link }}"
+                           target="_blank"
+                           class="max-2xl:w-[80%] certificate">
+                            <div class="aspect-2/3 h-fit">
+                                <img src="{{ site.baseurl }}{{ cert.img }}"
+                                     alt="{{ cert.name }}"
+                                     class="w-full h-full object-cover object-center border-2 border-cyan-800"
+                                     loading="lazy">
+                            </div>
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
         </div>
     </div>
 </div>

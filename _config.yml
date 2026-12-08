@@ -29,6 +29,10 @@ github_username: FrankWuensch
 menu_symbol: /src/symbols/menu.svg
 icon: /src/symbols/person.svg
 certificates:
+  - name: Techniker Mechatronik / Automatisierungstechnik
+    institute: Max-Eyth-Schule Kirchheim [2017-1019]
+    link: /src/certificates/Abschlusszeugnis_Technikerschule.pdf
+    img: /src/certificates/jpg/Abschlusszeugnis_Technikerschule.jpg
   - name: KUKA Programmieren 1
     institute: KUKA College Augsburg [2019]
     link: /src/certificates/KUKA_Programmieren_1.pdf
@@ -53,18 +57,147 @@ certificates:
     institute: IHK Akademie Bayern [2025]
     link: /src/certificates/IHK_Data_Analyst_DSP.pdf
     img: /src/certificates/jpg/IHK_Data_Analyst_DSP.jpg
-  - name: Agiles Projektmanagement Zertifikat [2026]
-    institute: Data Smart Point Academy GmbH Berlin
+  - name: Agiles Projektmanagement Zertifikat
+    institute: Data Smart Point Academy GmbH Berlin [2026]
     link: "/src/certificates/Agiles Projektmanagement Zertifikat.pdf"
     img: "/src/certificates/jpg/Agiles Projektmanagement Zertifikat.jpg"
-  - name: DSP MySQL Zertifikat [2026]
-    institute: Data Smart Point Academy GmbH Berlin
+  - name: DSP MySQL Zertifikat
+    institute: Data Smart Point Academy GmbH Berlin [2026]
     link: "/src/certificates/MySQL Zertifikat.pdf"
     img: "/src/certificates/jpg/MySQL Zertifikat.jpg"
-  - name: Virtualisierung mit Docker [2026]
-    institute: LinkedIn Learning
+  - name: Virtualisierung mit Docker
+    institute: LinkedIn Learning [2026]
     link: "/src/certificates/Abschlusszertifikat_Docker.pdf"
     img: "/src/certificates/jpg/Abschlusszertifikat_Docker.jpg"
+# thematical
+relevant_certificates:
+  sps:
+    - name: Techniker Mechatronik / Automatisierungstechnik
+      institute: Max-Eyth-Schule Kirchheim [2017-1019]
+      link: /src/certificates/Abschlusszeugnis_Technikerschule.pdf
+      img: /src/certificates/jpg/Abschlusszeugnis_Technikerschule.jpg
+    - name: KUKA Programmieren 1
+      institute: KUKA College Augsburg [2019]
+      link: /src/certificates/KUKA_Programmieren_1.pdf
+      img: /src/certificates/jpg/KUKA_Programmieren_1.jpg
+    - name: SPS Fachkraft
+      institute: ILS Hamburg [2019-2020]
+      link: /src/certificates/SPS_Fachkraft_ILS.pdf
+      img: /src/certificates/jpg/SPS_Fachkraft_ILS.jpg
+  it:
+    - name: Techniker Mechatronik / Automatisierungstechnik
+      institute: Max-Eyth-Schule Kirchheim [2017-1019]
+      link: /src/certificates/Abschlusszeugnis_Technikerschule.pdf
+      img: /src/certificates/jpg/Abschlusszeugnis_Technikerschule.jpg
+    - name: Geprüfter C++ Programmierer
+      institute: ILS Hamburg [2021-2022]
+      link: /src/certificates/CPP_Programmierer_ILS.pdf
+      img: /src/certificates/jpg/CPP_Programmierer_ILS.jpg
+    - name: Python Programmierer
+      institute: ILS Hamburg [2023-2024]
+      link: /src/certificates/Python_Programmierung_ILS.pdf
+      img: /src/certificates/jpg/Python_Programmierung_ILS.jpg
+    - name: Hackathon Kirchheim
+      institute: bwcon GmbH [2023]
+      link: /src/certificates/Hackathon_Kirchheim.pdf
+      img: /src/certificates/jpg/Hackathon_Kirchheim.jpg
+    - name: Virtualisierung mit Docker
+      institute: LinkedIn Learning [2026]
+      link: "/src/certificates/Abschlusszertifikat_Docker.pdf"
+      img: "/src/certificates/jpg/Abschlusszertifikat_Docker.jpg"
+    - name: Agiles Projektmanagement Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/Agiles Projektmanagement Zertifikat.pdf"
+      img: "/src/certificates/jpg/Agiles Projektmanagement Zertifikat.jpg"
+    - name: DSP MySQL Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/MySQL Zertifikat.pdf"
+      img: "/src/certificates/jpg/MySQL Zertifikat.jpg"
+  data:
+    - name: Techniker Mechatronik / Automatisierungstechnik
+      institute: Max-Eyth-Schule Kirchheim [2017-1019]
+      link: /src/certificates/Abschlusszeugnis_Technikerschule.pdf
+      img: /src/certificates/jpg/Abschlusszeugnis_Technikerschule.jpg
+    - name: Geprüfter C++ Programmierer
+      institute: ILS Hamburg [2021-2022]
+      link: /src/certificates/CPP_Programmierer_ILS.pdf
+      img: /src/certificates/jpg/CPP_Programmierer_ILS.jpg
+    - name: Python Programmierer
+      institute: ILS Hamburg [2023-2024]
+      link: /src/certificates/Python_Programmierung_ILS.pdf
+      img: /src/certificates/jpg/Python_Programmierung_ILS.jpg
+    - name: IHK Data Analyst
+      institute: IHK Akademie Bayern [2025]
+      link: /src/certificates/IHK_Data_Analyst_DSP.pdf
+      img: /src/certificates/jpg/IHK_Data_Analyst_DSP.jpg
+    - name: Agiles Projektmanagement Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/Agiles Projektmanagement Zertifikat.pdf"
+      img: "/src/certificates/jpg/Agiles Projektmanagement Zertifikat.jpg"
+    - name: DSP MySQL Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/MySQL Zertifikat.pdf"
+      img: "/src/certificates/jpg/MySQL Zertifikat.jpg"
+additional_certificates:
+  sps:
+    - name: Geprüfter C++ Programmierer
+      institute: ILS Hamburg [2021-2022]
+      link: /src/certificates/CPP_Programmierer_ILS.pdf
+      img: /src/certificates/jpg/CPP_Programmierer_ILS.jpg
+    - name: Python Programmierer
+      institute: ILS Hamburg [2023-2024]
+      link: /src/certificates/Python_Programmierung_ILS.pdf
+      img: /src/certificates/jpg/Python_Programmierung_ILS.jpg
+    - name: Hackathon Kirchheim
+      institute: bwcon GmbH [2023]
+      link: /src/certificates/Hackathon_Kirchheim.pdf
+      img: /src/certificates/jpg/Hackathon_Kirchheim.jpg
+    - name: IHK Data Analyst
+      institute: IHK Akademie Bayern [2025]
+      link: /src/certificates/IHK_Data_Analyst_DSP.pdf
+      img: /src/certificates/jpg/IHK_Data_Analyst_DSP.jpg
+    - name: Agiles Projektmanagement Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/Agiles Projektmanagement Zertifikat.pdf"
+      img: "/src/certificates/jpg/Agiles Projektmanagement Zertifikat.jpg"
+    - name: DSP MySQL Zertifikat
+      institute: Data Smart Point Academy GmbH Berlin [2026]
+      link: "/src/certificates/MySQL Zertifikat.pdf"
+      img: "/src/certificates/jpg/MySQL Zertifikat.jpg"
+    - name: Virtualisierung mit Docker
+      institute: LinkedIn Learning [2026]
+      link: "/src/certificates/Abschlusszertifikat_Docker.pdf"
+      img: "/src/certificates/jpg/Abschlusszertifikat_Docker.jpg"
+  it:
+    - name: KUKA Programmieren 1
+      institute: KUKA College Augsburg [2019]
+      link: /src/certificates/KUKA_Programmieren_1.pdf
+      img: /src/certificates/jpg/KUKA_Programmieren_1.jpg
+    - name: SPS Fachkraft
+      institute: ILS Hamburg [2019-2020]
+      link: /src/certificates/SPS_Fachkraft_ILS.pdf
+      img: /src/certificates/jpg/SPS_Fachkraft_ILS.jpg
+    - name: IHK Data Analyst
+      institute: IHK Akademie Bayern [2025]
+      link: /src/certificates/IHK_Data_Analyst_DSP.pdf
+      img: /src/certificates/jpg/IHK_Data_Analyst_DSP.jpg
+  data:
+    - name: KUKA Programmieren 1
+      institute: KUKA College Augsburg [2019]
+      link: /src/certificates/KUKA_Programmieren_1.pdf
+      img: /src/certificates/jpg/KUKA_Programmieren_1.jpg
+    - name: SPS Fachkraft
+      institute: ILS Hamburg [2019-2020]
+      link: /src/certificates/SPS_Fachkraft_ILS.pdf
+      img: /src/certificates/jpg/SPS_Fachkraft_ILS.jpg
+    - name: Hackathon Kirchheim
+      institute: bwcon GmbH [2023]
+      link: /src/certificates/Hackathon_Kirchheim.pdf
+      img: /src/certificates/jpg/Hackathon_Kirchheim.jpg
+    - name: Virtualisierung mit Docker
+      institute: LinkedIn Learning [2026]
+      link: "/src/certificates/Abschlusszertifikat_Docker.pdf"
+      img: "/src/certificates/jpg/Abschlusszertifikat_Docker.jpg"
 
 plugins:
   - jekyll-inline-svg
